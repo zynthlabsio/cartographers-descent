@@ -1,8 +1,8 @@
 # The Cartographer's Descent — 3 Floors, 12 Secret Rooms, One Way Out
 
 [![Make.fun competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![Rank](https://make.fun/badge/best-maze-game-20261212-1200/maungzy86/cartographers-descent/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![Reward](https://make.fun/badge/best-maze-game-20261212-1200/maungzy86/cartographers-descent/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![Rank](https://make.fun/badge/best-maze-game-20261212-1200/zynthlabsio/cartographers-descent/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![Reward](https://make.fun/badge/best-maze-game-20261212-1200/zynthlabsio/cartographers-descent/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 You are Ira Voss, cartographer of the deep. Three procedural maze floors stand
 between you and the surface: the Sunlit Galleries, the Drowned Stacks, and the
